@@ -1,5 +1,6 @@
 # Dreams Starter App
 
+[![Build with AI](https://img.shields.io/badge/Build_with_AI-Open_in_your_builder-black?style=for-the-badge)](https://roxyapi.com/templates/dreams-starter-app#builders)
 [![Get API Key](https://img.shields.io/badge/Get_API_Key-roxyapi.com-black?style=for-the-badge)](https://roxyapi.com/pricing)
 [![API Docs](https://img.shields.io/badge/API_Docs-Reference-black?style=for-the-badge)](https://roxyapi.com/api-reference#tag/dreams)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=for-the-badge)](https://github.com/RoxyAPI/dreams-starter-app/blob/main/LICENSE)
