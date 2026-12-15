@@ -5,7 +5,9 @@
 [![API Docs](https://img.shields.io/badge/API_Docs-Reference-black?style=for-the-badge)](https://roxyapi.com/api-reference#tag/dreams)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=for-the-badge)](https://github.com/RoxyAPI/dreams-starter-app/blob/main/LICENSE)
 
-Open-source React Native (Expo) template for a dream interpretation app: a seeded daily dream symbol, an A to Z dream dictionary, keyword search across 2,000+ dream symbols, and random symbol discovery. Built on the [Roxy](https://roxyapi.com) Dreams API and the official [@roxyapi/sdk](https://www.npmjs.com/package/@roxyapi/sdk). One API key, every dreams endpoint, full control over your native UI.
+Open-source React Native (Expo) template for a dream interpretation app: a seeded daily dream symbol, an A to Z dream dictionary, keyword search across 2,200+ dream symbols, and random symbol discovery. Built on the [Roxy](https://roxyapi.com) Dreams API and the official [@roxyapi/sdk](https://www.npmjs.com/package/@roxyapi/sdk). One API key, every dreams endpoint, full control over your native UI.
+
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
 
 Fork it, set one environment variable, and ship.
 
@@ -26,7 +28,7 @@ Fork it, set one environment variable, and ship.
 
 - **Daily symbol** seeded per device, so a user sees the same dream symbol all day, with a concise daily message and the full interpretation one tap away.
 - **A to Z dictionary** that browses every dream symbol by starting letter, backed by live per-letter counts.
-- **Keyword search** across 2,000+ dream meanings: flying dreams, teeth falling out, snake dreams, water dreams, being chased, and thousands more.
+- **Keyword search** across 2,200+ dream meanings: flying dreams, teeth falling out, snake dreams, water dreams, being chased, and thousands more.
 - **Random discovery** of multiple symbols for journaling prompts and meditation.
 - **Full interpretations** covering subconscious symbolism, emotional significance, and connections to waking life.
 - **Dark mode** with a purple dream theme that follows the device setting.
@@ -39,7 +41,7 @@ Fork it, set one environment variable, and ship.
 | [Expo Router](https://docs.expo.dev/router/introduction/) | File-based navigation with bottom tabs |
 | [@roxyapi/sdk](https://www.npmjs.com/package/@roxyapi/sdk) | Fully typed RoxyAPI client. One key, every domain. |
 | [NativeWind v4](https://www.nativewind.dev) | Tailwind CSS for React Native |
-| [Roxy Dreams API](https://roxyapi.com/products/dreams-api) | 2,000+ dream symbols with psychological interpretations |
+| [Roxy Dreams API](https://roxyapi.com/products/dreams-api) | 2,200+ dream symbols with psychological interpretations |
 
 ## Quick start
 
@@ -53,7 +55,7 @@ npm install
 
 ### 2. Get your API key
 
-Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**. One key unlocks every dreams endpoint. Add it to `.env`:
+Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**, or ask for a free 14-day trial key at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial). One key unlocks every dreams endpoint. Add it to `.env`:
 
 ```
 EXPO_PUBLIC_ROXY_API_KEY=your-api-key-here

@@ -13,7 +13,7 @@ export function RoxyBranding() {
         Powered by RoxyAPI
       </Text>
       <Text style={{ fontSize: 16, color: '#6b7280', marginBottom: 32, textAlign: 'center', paddingHorizontal: 16 }}>
-        Professional Dream Interpretation API with 2,000+ symbols, psychological meanings, and thematic analysis
+        Professional Dream Interpretation API with 2,200+ symbols, psychological meanings, and thematic analysis
       </Text>
       <View style={{ width: '100%', maxWidth: 400, gap: 12 }}>
         <Pressable
