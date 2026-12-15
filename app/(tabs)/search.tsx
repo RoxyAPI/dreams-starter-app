@@ -101,7 +101,7 @@ export default function SearchScreen() {
             Search Dream Symbols
           </Text>
           <Text className="text-zinc-500 dark:text-zinc-400 text-center">
-            Enter a keyword to search 2,000+ dream meanings
+            Enter a keyword to search 2,200+ dream meanings
           </Text>
         </View>
       ) : (
